@@ -4,7 +4,7 @@ Welcome to my personal portfolio! 🚀
 
 I am **Bhavya Sri**, a Computer Science Engineering student passionate about technology, software development, and building innovative solutions. This portfolio showcases my skills, projects, certifications, achievements, and learning journey in the world of technology.
 
-🌐 **Live Portfolio:** [Add your GitHub Pages URL here]
+🌐 **Live Portfolio:** https://bhavya1101-cse.github.io/portfolio/
 
 ---
 
