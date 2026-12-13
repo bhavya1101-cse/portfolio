@@ -126,7 +126,7 @@ I am particularly interested in exploring opportunities in:
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: https://www.linkedin.com/in/bhavya-sri-8a514337b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+* 💼 LinkedIn: https://www.linkedin.com/in/bhavya-sri-8a514337b
 * 💻 GitHub: https://github.com/bhavya1101-cse
 * 📧 Email: bhavyasri.tech.01@gmail.com
 
