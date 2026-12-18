@@ -1,850 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Bhavya Sri | CSE Student & Developer</title>
-
-    <meta name="description"
-          content="Bhavya Sri - Computer Science Engineering student, developer, problem solver and technology enthusiast.">
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-          rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhavya Sri | Full Stack Developer</title>
+  <meta name="description" content="Bhavya Sri, B.Tech CSE student at BVRIT and full stack developer. Projects include StayScape, TraceVault and Cyber Black Box.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- ================= NAVBAR ================= -->
-
-<header class="navbar">
-
-    <div class="logo">
-        Bhavya<span>.</span>
-    </div>
-
-    <nav id="navMenu">
-
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
-
-    </nav>
-
-    <button class="menu-btn" id="menuBtn">
-        <i class="fa-solid fa-bars"></i>
-    </button>
-
+<header class="nav">
+  <a href="#top" class="logo">Bhavya<span>.</span></a>
+  <nav id="navMenu">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
 </header>
 
+<main id="top">
 
-<!-- ================= HOME ================= -->
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Full stack developer · Hyderabad</p>
+      <h1>Hi, I'm Bhavya Sri.<br>I build web apps people can actually use.</h1>
+      <p class="lead">B.Tech CSE student at BVRIT Narsapur (CGPA 9.20). I work with Node.js, Express, MongoDB, React and FastAPI, and I like mixing web development with AI.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-dark">See my work</a>
+        <a href="mailto:bhavyasri.tech.01@gmail.com" class="btn btn-line">Email me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/bhavya1101-cse" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/bhavya-sri-8a514337b" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://leetcode.com/u/bhavya1101/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="block block-a"></div>
+      <div class="block block-b"></div>
+      <img src="bhavya5.jpeg" alt="Bhavya Sri">
+    </div>
+  </section>
 
-<section id="home" class="hero">
-    <div class="premium-photo">
-
-        <!-- Ambient glow behind photo -->
-        <div class="photo-glow"></div>
-
-        <!-- Main photo frame -->
-        <div class="photo-frame">
-
-            <img
-                src="bhavya5.jpeg"
-                alt="Bhavya Sri - Computer Science Engineering Student"
-                class="profile-image"
-                onerror="this.style.display='none'; this.parentElement.classList.add('image-error');"
-            >
-
-            <!-- Fallback if image doesn't load -->
-            <div class="photo-fallback">
-                <span>BS</span>
-            </div>
-
+  <!-- FEATURED PROJECT -->
+  <section id="work" class="section">
+    <p class="label">Featured project</p>
+    <article class="featured reveal">
+      <div class="featured-text">
+        <h2>StayScape</h2>
+        <p class="sub">Accommodation booking platform</p>
+        <p>An Airbnb-inspired app where people list places to stay, browse them by category or country, see each stay on a map and leave reviews.</p>
+        <ul class="points">
+          <li>Sign up and log in with Passport.js; only owners can edit or delete their listings</li>
+          <li>Photo uploads to Cloudinary and location maps with Mapbox</li>
+          <li>Star-rated reviews, category filters and Joi validation</li>
+          <li>MVC structure, deployed on Render with MongoDB Atlas</li>
+        </ul>
+        <p class="stack">Node.js · Express · MongoDB · EJS · Bootstrap</p>
+        <div class="links">
+          <a href="https://stay-scape-sk11.onrender.com/listings" target="_blank" rel="noopener" class="btn btn-dark">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/bhavya1101-cse/stay-scape" target="_blank" rel="noopener" class="btn btn-line">Code</a>
         </div>
+      </div>
+      <div class="featured-art" aria-hidden="true">
+        <svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="320" height="260" rx="18" fill="#F2C14E"/>
+          <rect x="22" y="200" width="276" height="10" rx="5" fill="#1D1D1B" opacity=".12"/>
+          <!-- house -->
+          <rect x="70" y="112" width="130" height="92" fill="#FFFDF8"/>
+          <polygon points="58,116 135,58 212,116" fill="#E4572E"/>
+          <rect x="120" y="154" width="30" height="50" fill="#2F4858"/>
+          <rect x="84" y="130" width="24" height="22" fill="#2F4858" opacity=".85"/>
+          <rect x="162" y="130" width="24" height="22" fill="#2F4858" opacity=".85"/>
+          <!-- tree -->
+          <rect x="236" y="160" width="8" height="44" fill="#2F4858"/>
+          <circle cx="240" cy="150" r="24" fill="#2F4858" opacity=".85"/>
+          <!-- map pin -->
+          <path d="M252 40c-17 0-30 13-30 29 0 22 30 49 30 49s30-27 30-49c0-16-13-29-30-29z" fill="#E4572E"/>
+          <circle cx="252" cy="69" r="10" fill="#FFFDF8"/>
+          <!-- review card -->
+          <rect x="26" y="26" width="104" height="44" rx="8" fill="#FFFDF8"/>
+          <g fill="#E4572E">
+            <polygon points="42,40 45,46 52,47 47,51 48,58 42,55 36,58 37,51 32,47 39,46"/>
+            <polygon points="62,40 65,46 72,47 67,51 68,58 62,55 56,58 57,51 52,47 59,46"/>
+            <polygon points="82,40 85,46 92,47 87,51 88,58 82,55 76,58 77,51 72,47 79,46"/>
+            <polygon points="102,40 105,46 112,47 107,51 108,58 102,55 96,58 97,51 92,47 99,46"/>
+          </g>
+        </svg>
+      </div>
+    </article>
+  </section>
 
-        <!-- Futuristic decorative elements -->
-        <span class="tech-dot dot-one"></span>
-        <span class="tech-dot dot-two"></span>
-        <span class="tech-dot dot-three"></span>
+  <!-- MORE PROJECTS -->
+  <section class="section">
+    <p class="label">More projects</p>
+    <div class="grid">
 
-        <span class="tech-line line-one"></span>
-        <span class="tech-line line-two"></span>
+      <article class="card reveal">
+        <div class="card-top"><span class="dot" style="background:#E4572E"></span><span class="tag">SIH 2026 · Team Lead</span></div>
+        <h3>TraceVault</h3>
+        <p>AI email threat forensics. A Chrome extension flags suspicious Gmail messages and a FastAPI backend checks headers, IPs and links, then builds a report.</p>
+        <p class="stack">React · FastAPI · Gemini · Chrome Extension</p>
+        <div class="card-links">
+          <a href="https://tracevault-seven.vercel.app/" target="_blank" rel="noopener">Live</a>
+          <a href="https://github.com/bhavya1101-cse/tracevault" target="_blank" rel="noopener">Code</a>
+          <a href="https://youtu.be/xCil3B_eL1w" target="_blank" rel="noopener">Demo video</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="dot" style="background:#2F4858"></span><span class="tag">Security · AI</span></div>
+        <h3>Cyber Black Box</h3>
+        <p>Digital forensics platform that collects security evidence, links events into an attack timeline and explains the root cause in a report.</p>
+        <p class="stack">React · FastAPI · Gemini · LangChain</p>
+        <div class="card-links">
+          <a href="https://cyber-black-box.vercel.app" target="_blank" rel="noopener">Live</a>
+          <a href="https://github.com/bhavya1101-cse/cyber-black-box" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="dot" style="background:#F2C14E"></span><span class="tag">NeuraX 3.0 Hackathon</span></div>
+        <h3>DigiShield</h3>
+        <p>Digital identity resolution and evidence engine with a synthetic-face liveness check.</p>
+        <p class="stack">React · FastAPI · Python</p>
+        <div class="card-links">
+          <a href="https://github.com/bhavya1101-cse/digishield" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="dot" style="background:#2F4858"></span><span class="tag">Demux Hackathon · Team Lead</span></div>
+        <h3>Crop Compass</h3>
+        <p>Decision support for small farmers across the crop cycle, including crop disease detection.</p>
+        <p class="stack">Python · Web</p>
+        <div class="card-links">
+          <a href="https://github.com/bhavya1101-cse/crop-compass" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="dot" style="background:#E4572E"></span><span class="tag">Computer Vision</span></div>
+        <h3>Smart Traffic Management</h3>
+        <p>Detects vehicles and adjusts traffic-signal timing, with a live simulation to show the effect.</p>
+        <p class="stack">Python · YOLO · Pygame</p>
+        <div class="card-links">
+          <a href="https://github.com/bhavya1101-cse/smart-traffic-management" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top"><span class="dot" style="background:#F2C14E"></span><span class="tag">Internship task</span></div>
+        <h3>Mini CRM</h3>
+        <p>Lead management system to store client leads and track follow-ups.</p>
+        <p class="stack">MongoDB · Express · React · Node</p>
+        <div class="card-links">
+          <a href="https://github.com/bhavya1101-cse/mini-crm-lead-management" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
 
     </div>
-    <div class="hero-content">
+  </section>
 
-        <p class="small-heading">
-            HELLO, I'M
-        </p>
-
-        <h1>
-            Bhavya <span>Sri</span>
-        </h1>
-        <h2>
-            Computer Science Engineering Student
-        </h2>
-
-        <p class="hero-description">
-
-            I am a CSE student passionate about
-            <strong>software development, problem solving,
-            AI/ML and building technology for real-world problems.</strong>
-
-            Currently learning, experimenting and building
-            one project at a time.
-
-        </p>
-
-
-        <div class="hero-buttons">
-
-            <a href="#projects" class="btn primary-btn">
-                View My Work
-            </a>
-
-            <a href="#contact" class="btn secondary-btn">
-                Let's Connect
-            </a>
-
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <p class="label">Experience</p>
+    <div class="rows">
+      <div class="row reveal">
+        <div class="row-when">Aug – Sep 2026</div>
+        <div>
+          <h3>Full Stack Web Developer Intern · Future Interns</h3>
+          <p>Remote. Built a lead management CRM and a responsive website for a local business from task briefs.</p>
         </div>
-
-
-        <div class="social-links">
-
-            <a href="https://github.com/bhavya1101-cse" target="_blank">
-                <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/bhavya-sri-8a514337b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
-
-            <a href="https://leetcode.com/u/bhavya1101/" target="_blank">
-                <i class="fa-solid fa-code"></i>
-            </a>
-
+      </div>
+      <div class="row reveal">
+        <div class="row-when">Aug 2026</div>
+        <div>
+          <h3>Web Developer Intern · InAmigos Foundation</h3>
+          <p>Remote. Built and updated responsive pages for the foundation's website with HTML, CSS and JavaScript.</p>
         </div>
-
+      </div>
     </div>
-</section>
+  </section>
 
-
-<!-- ================= ABOUT ================= -->
-
-<section id="about" class="section">
-
-    <div class="section-title">
-
-        <p>GET TO KNOW ME</p>
-
-        <h2>About Me</h2>
-
+  <!-- ABOUT + SKILLS -->
+  <section id="about" class="section about">
+    <div class="reveal">
+      <p class="label">About</p>
+      <p class="about-text">I'm a second-year CSE student who learns best by building. Most of what I know came from finishing projects, deploying them and fixing what broke. Right now I'm working on DSA in Java and an AI/ML program at iHub, IIIT Hyderabad, and I'm looking for a full stack internship.</p>
     </div>
-
-
-    <div class="about-container">
-
-        <div class="about-text">
-
-            <p>
-
-                I'm <strong>Bhavya Sri</strong>, a Computer Science
-                Engineering student at <strong>BVRIT Narsapur</strong>.
-
-                I am passionate about technology, problem solving and
-                creating practical solutions to real-world challenges.
-
-            </p>
-
-
-            <p>
-
-                Currently, I am strengthening my foundations in
-                <strong>Data Structures and Algorithms</strong> and <strong>Web Development</strong> while
-                learning Java, Python, and Artificial Intelligence.
-
-            </p>
-
-
-            <p>
-
-                I enjoy participating in hackathons and coding
-                competitions because they challenge me to think
-                creatively, work with teams and turn ideas into
-                working solutions.
-
-            </p>
-
-
-            <div class="about-stats">
-
-                <div class="stat">
-
-                    <h3>9.2+</h3>
-
-                    <p>CGPA</p>
-
-                </div>
-
-
-                <div class="stat">
-
-                    <h3>02+</h3>
-
-                    <p>Projects</p>
-
-                </div>
-
-
-                <div class="stat">
-
-                    <h3>∞</h3>
-
-                    <p>Learning</p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <div class="about-card">
-
-            <h3>Currently</h3>
-
-            <ul>
-
-                <li>
-                    <i class="fa-solid fa-code"></i>
-                    Learning Data Structures & Algorithms
-                </li>
-
-                <li>
-                    <i class="fa-solid fa-laptop-code"></i>
-                    Exploring Web Development
-                </li>
-
-                <li>
-                    <i class="fa-solid fa-brain"></i>
-                    Exploring AI & Machine Learning
-                </li>
-
-                <li>
-                    <i class="fa-solid fa-trophy"></i>
-                    Participating in Hackathons
-                </li>
-
-                <li>
-                    <i class="fa-solid fa-rocket"></i>
-                    Building Projects
-                </li>
-
-            </ul>
-
-        </div>
-
+    <div class="skills reveal">
+      <div><h4>Languages</h4><p>Java, Python, JavaScript, C, SQL</p></div>
+      <div><h4>Frontend</h4><p>React, HTML, CSS, EJS, Tailwind, Bootstrap</p></div>
+      <div><h4>Backend</h4><p>Node.js, Express, FastAPI, REST APIs, Passport.js</p></div>
+      <div><h4>Databases</h4><p>MongoDB, MySQL, ChromaDB</p></div>
+      <div><h4>Tools</h4><p>Git, GitHub, Vercel, Render, Cloudinary, Mapbox, Gemini API</p></div>
+      <div><h4>Core CS</h4><p>DSA, OOP, DBMS</p></div>
     </div>
+  </section>
 
-</section>
-
-
-<!-- ================= SKILLS ================= -->
-
-<section id="skills" class="section dark-section">
-
-    <div class="section-title">
-
-        <p>WHAT I WORK WITH</p>
-
-        <h2>Skills & Technologies</h2>
-
+  <!-- EDUCATION + ACHIEVEMENTS -->
+  <section class="section two-col">
+    <div class="reveal">
+      <p class="label">Education</p>
+      <ul class="plain">
+        <li><strong>B.Tech, CSE · BVRIT Narsapur</strong><span>2025 – 2029 · CGPA 9.20</span></li>
+        <li><strong>Intermediate (MPC) · Sri Vidhya Junior College</strong><span>2023 – 2025 · CGPA 9.73</span></li>
+        <li><strong>Class X (CBSE) · Kendriya Vidyalaya Gachibowli</strong><span>2022 – 2023 · CGPA 9.18</span></li>
+      </ul>
     </div>
-
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-
-            <i class="fa-solid fa-code"></i>
-
-            <h3>Programming</h3>
-
-            <div class="tags">
-
-                <span>C</span>
-                <span>C++</span>
-                <span>Java</span>
-                <span>Python</span>
-
-            </div>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <i class="fa-solid fa-layer-group"></i>
-
-            <h3>Core CS</h3>
-
-            <div class="tags">
-
-                <span>DSA</span>
-                <span>OOP</span>
-                <span>DBMS</span>
-                <span>SQL</span>
-
-            </div>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <i class="fa-solid fa-globe"></i>
-
-            <h3>Web Development</h3>
-
-            <div class="tags">
-
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-
-            </div>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <i class="fa-solid fa-brain"></i>
-
-            <h3>Exploring</h3>
-
-            <div class="tags">
-
-                <span>AI</span>
-                <span>Machine Learning</span>
-                <span>Computer Vision</span>
-
-            </div>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <i class="fa-brands fa-github"></i>
-
-            <h3>Tools</h3>
-
-            <div class="tags">
-
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>VS Code</span>
-
-            </div>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <i class="fa-solid fa-lightbulb"></i>
-
-            <h3>Strengths</h3>
-
-            <div class="tags">
-
-                <span>Problem Solving</span>
-                <span>Teamwork</span>
-                <span>Learning</span>
-
-            </div>
-
-        </div>
-
+    <div class="reveal">
+      <p class="label">Hackathons &amp; certificates</p>
+      <ul class="plain">
+        <li><strong>Smart India Hackathon 2026</strong><span>Team Lead, cleared the college internal round</span></li>
+        <li><strong>Demux (BVRIT) · NeuraX 3.0 (CMR) · TKR 3-day</strong><span>Team Lead at Demux</span></li>
+        <li><strong>NPTEL Programming in Java</strong><span>Elite + Silver</span></li>
+        <li><strong>AI/ML Program, iHub IIIT Hyderabad</strong><span>Sep 2026 – Feb 2027, ongoing</span></li>
+      </ul>
     </div>
+  </section>
 
-</section>
-
-
-<!-- ================= PROJECTS ================= -->
-
-<section id="projects" class="section">
-
-    <div class="section-title">
-
-        <p>WHAT I'M BUILDING</p>
-
-        <h2>Featured Projects</h2>
-
+  <!-- CONTACT -->
+  <section id="contact" class="section contact reveal">
+    <h2>Have an internship or a project in mind?</h2>
+    <p>I'm open to remote internships in full stack or software development.</p>
+    <a href="mailto:bhavyasri.tech.01@gmail.com" class="mail">bhavyasri.tech.01@gmail.com</a>
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/bhavya-sri-8a514337b" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/bhavya1101-cse" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://leetcode.com/u/bhavya1101/" target="_blank" rel="noopener">LeetCode</a>
     </div>
+  </section>
 
-
-    <div class="projects-grid">
-
-
-        <!-- PROJECT 1 -->
-
-        <article class="project-card">
-
-            <div class="project-icon">
-
-                <i class="fa-solid fa-traffic-light"></i>
-
-            </div>
-
-
-            <div class="project-content">
-
-                <p class="project-type">
-                    AI / COMPUTER VISION
-                </p>
-
-                <h3>
-                    Smart Traffic Management System
-                </h3>
-
-                <p>
-
-                    A technology-driven project focused on
-                    intelligent traffic management and urban
-                    congestion. The system explores vehicle
-                    detection and traffic simulation to understand
-                    how AI can support smarter traffic solutions.
-
-                </p>
-
-
-                <div class="project-tags">
-
-                    <span>Python</span>
-                    <span>YOLO</span>
-                    <span>Pygame</span>
-                    <span>AI</span>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- PROJECT 2 -->
-
-        <article class="project-card">
-
-            <div class="project-icon">
-
-                <i class="fa-solid fa-microchip"></i>
-
-            </div>
-
-
-            <div class="project-content">
-
-                <p class="project-type">
-                    AI / MSME
-                </p>
-
-                <h3>
-                    AI-Powered Smart Quality Inspection System
-                </h3>
-
-                <p>
-
-                    A proposed AI-based quality inspection solution
-                    designed to help MSMEs automate product defect
-                    detection using image processing and deep
-                    learning techniques.
-
-                </p>
-
-
-                <div class="project-tags">
-
-                    <span>AI/ML</span>
-                    <span>CNN</span>
-                    <span>YOLO</span>
-                    <span>Computer Vision</span>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-        <!-- PROJECT 3 -->
-
-        <article class="project-card coming-soon">
-
-            <div class="project-icon">
-
-                <i class="fa-solid fa-code"></i>
-
-            </div>
-
-
-            <div class="project-content">
-
-                <p class="project-type">
-                    IN PROGRESS
-                </p>
-
-                <h3>
-                    More Projects Coming Soon
-                </h3>
-
-                <p>
-
-                    Currently learning, experimenting and
-                    building new projects in software development,
-                    web technologies and AI.
-
-                </p>
-
-
-                <div class="project-tags">
-
-                    <span>Learning</span>
-                    <span>Building</span>
-                    <span>Exploring</span>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-    </div>
-
-</section>
-
-
-<!-- ================= EDUCATION ================= -->
-
-<section id="education" class="section dark-section">
-
-    <div class="section-title">
-
-        <p>MY ACADEMIC JOURNEY</p>
-
-        <h2>Education</h2>
-
-    </div>
-
-
-    <div class="timeline">
-
-        <div class="timeline-item">
-
-            <div class="timeline-dot"></div>
-
-            <div class="timeline-content">
-
-                <span class="timeline-date">
-                    2026 – Present (2025-2029)
-                </span>
-
-                <h3>
-                    Bachelor of Technology — Computer Science Engineering
-                </h3>
-
-                <h4>
-                    BVRIT Narsapur
-                </h4>
-
-                <p>
-
-                    Currently pursuing B.Tech in Computer Science
-                    Engineering, building strong foundations in
-                    programming, data structures, algorithms and
-                    core computer science concepts.
-
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <div class="timeline-item">
-
-            <div class="timeline-dot"></div>
-
-            <div class="timeline-content">
-
-                <span class="timeline-date">
-                    Higher Secondary Education
-                </span>
-
-                <h3>
-                    Intermediate — MPC
-                </h3>
-
-                <p>
-
-                    Completed Intermediate education with a strong
-                    foundation in Mathematics, Physics and Chemistry.
-
-                </p>
-
-            </div>
-
-        </div>
-        <div class="timeline-item">
-
-            <div class="timeline-dot"></div>
-
-            <div class="timeline-content">
-
-                <span class="timeline-date">
-                    Secondary Education
-                </span>
-
-                <h3>
-                    Schooling - CBSE
-                </h3>
-
-                <h4>
-                    Kendriya Vidyalaya
-                </h4>
-
-                <p>
-
-                    Done Schooling from kendriya vidyalaya gachibowli with strong communication and management skills!
-
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= ACHIEVEMENTS ================= -->
-
-<section id="achievements" class="section">
-
-    <div class="section-title">
-
-        <p>MY JOURNEY</p>
-
-        <h2>Achievements & Activities</h2>
-
-    </div>
-
-
-    <div class="achievement-grid">
-
-
-        <div class="achievement-card">
-
-            <i class="fa-solid fa-trophy"></i>
-
-            <h3>Hackathons</h3>
-
-            <p>
-
-                Participating in hackathons and exploring
-                technology-driven solutions for real-world
-                problems.
-
-            </p>
-
-        </div>
-
-
-        <div class="achievement-card">
-
-            <i class="fa-solid fa-laptop-code"></i>
-
-            <h3>Coding Competitions</h3>
-
-            <p>
-
-                Improving problem-solving and programming skills
-                through coding competitions and practice.
-
-            </p>
-
-        </div>
-
-
-        <div class="achievement-card">
-
-            <i class="fa-solid fa-certificate"></i>
-
-            <h3>Certifications</h3>
-
-            <p>
-
-                Continuously learning through online courses,
-                certifications and hands-on technical practice.
-
-            </p>
-
-        </div>
-
-
-        <div class="achievement-card">
-
-            <i class="fa-solid fa-rocket"></i>
-
-            <h3>Continuous Growth</h3>
-
-            <p>
-
-                Building projects, learning new technologies and
-                working towards becoming a strong software
-                developer.
-
-            </p>
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-<!-- ================= JOURNEY ================= -->
-
-<section class="journey-section">
-
-    <div class="journey-content">
-
-        <p>
-            MY JOURNEY IS JUST BEGINNING
-        </p>
-
-        <h2>
-            Learn. Build. Fail. Improve.
-        </h2>
-
-        <span>
-            Repeat.
-        </span>
-
-        <p class="journey-text">
-
-            Every project teaches me something new.
-            Every challenge makes me better.
-            I'm building my skills one step at a time.
-
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- ================= CONTACT ================= -->
-
-<section id="contact" class="section contact-section">
-
-    <div class="section-title">
-
-        <p>LET'S CONNECT</p>
-
-        <h2>Get In Touch</h2>
-
-    </div>
-
-
-    <div class="contact-container">
-
-        <p>
-
-            Whether it's a project collaboration, hackathon,
-            internship opportunity or simply a conversation
-            about technology, feel free to connect with me.
-
-        </p>
-
-
-        <div class="contact-buttons">
-
-            <a href="mailto:bhavyasri.tech.01@gmail.com"
-               class="btn primary-btn">
-
-                <i class="fa-solid fa-envelope"></i>
-
-                Email Me
-
-            </a>
-
-
-            <a href="https://www.linkedin.com/in/bhavya-sri-8a514337b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-               target="_blank"
-               class="btn secondary-btn">
-
-                <i class="fa-brands fa-linkedin"></i>
-
-                LinkedIn
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ================= FOOTER ================= -->
+</main>
 
 <footer>
-
-    <p>
-
-        Designed & Built by
-        <strong>Bhavya Sri</strong>
-
-    </p>
-
-    <p class="footer-small">
-
-        © 2026 Bhavya Sri. All rights reserved.
-
-    </p>
-
+  <p>© 2026 Bhavya Sri · Built with HTML, CSS and JavaScript</p>
 </footer>
 
-
-<!-- ================= BACK TO TOP ================= -->
-
-<button id="backToTop">
-
-    <i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
-
 <script src="script.js"></script>
-
 </body>
-
 </html>

@@ -1,139 +1,50 @@
-# 👩‍💻 Bhavya Sri — Personal Portfolio
+# Bhavya Sri | Portfolio
 
-Welcome to my personal portfolio! 🚀
+My personal portfolio website: a clean, flat 2D single-page site that shows my projects, internships, skills and how to reach me.
 
-I am **Bhavya Sri**, a Computer Science Engineering student passionate about technology, software development, and building innovative solutions. This portfolio showcases my skills, projects, certifications, achievements, and learning journey in the world of technology.
+**Live site:** https://bhavya1101-cse.github.io/portfolio/
 
-🌐 **Live Portfolio:** https://bhavya1101-cse.github.io/portfolio/
+![Portfolio home page](screenshots/desktop.png)
 
----
+## Screenshots
 
-## 👩‍💻 About Me
+| Featured project | Mobile |
+| --- | --- |
+| ![StayScape featured project section](screenshots/projects.png) | <img src="screenshots/mobile.png" alt="Portfolio on mobile" width="260"> |
 
-🎓 Computer Science Engineering Student at **BVRIT Narsapur**
+<details>
+<summary>Full page</summary>
 
-💻 Interested in **Web Development, Data Structures & Algorithms, Python, Artificial Intelligence, and Machine Learning**
+![Full page screenshot](screenshots/full-page.png)
 
-🚀 Passionate about learning new technologies and turning ideas into practical projects
+</details>
 
-🏆 Interested in participating in **Hackathons, Coding Competitions, and Technical Events**
+## What's on the site
 
-📚 Continuously working on improving my technical and problem-solving skills
+- **Featured project:** [StayScape](https://github.com/bhavya1101-cse/stay-scape), a full stack accommodation booking platform ([live demo](https://stay-scape-sk11.onrender.com/listings))
+- **More projects:** TraceVault, Cyber Black Box, DigiShield, Crop Compass, Smart Traffic Management and Mini CRM, with live and code links
+- **Experience:** web development internships at Future Interns and InAmigos Foundation
+- **About, skills, education and hackathons**
+- **Contact:** email, LinkedIn, GitHub and LeetCode
 
----
+## Built with
 
-## 🛠️ Technical Skills
+- HTML, CSS and vanilla JavaScript (no frameworks)
+- Google Fonts (Space Grotesk, Inter) and Font Awesome icons
+- Responsive layout with CSS Grid, a mobile menu and scroll-in animations that respect reduced-motion settings
+- Deployed on GitHub Pages through a GitHub Actions workflow
 
-### Programming Languages
+## Run it locally
 
-* C
-* C++
-* Java
-* Python
+```bash
+git clone https://github.com/bhavya1101-cse/portfolio.git
+cd portfolio
+```
 
-### Web Technologies
+Then open `index.html` in your browser. No build step is needed.
 
-* HTML
-* CSS
-* JavaScript
+## Contact
 
-### Computer Science Fundamentals
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Database Management Systems
-* SQL
-
-### Tools & Platforms
-
-* Git
-* GitHub
-* Visual Studio Code
-* LeetCode
-* HackerRank
-
----
-
-## 🚀 Featured Projects
-
-### 🚦 AI-Powered Smart Traffic Management System
-
-An intelligent traffic management solution designed to optimize urban traffic flow using computer vision, machine learning, and algorithmic optimization.
-
-**Key Technologies:**
-
-* Python
-* YOLOv7
-* Computer Vision
-* Machine Learning
-* Pygame
-
-**Key Features:**
-
-* Vehicle detection
-* Traffic analysis
-* Dynamic traffic signal optimization
-* Real-time traffic visualization
-
----
-
-### 🌐 Personal Portfolio Website
-
-A modern, responsive personal portfolio website designed to showcase my skills, projects, achievements, and professional journey.
-
-**Technologies:**
-
-* HTML
-* CSS
-* JavaScript
-* GitHub Pages
-
----
-
-## 🏆 Hackathons & Competitions
-
-* Participated in technical hackathons and coding competitions
-* Worked on innovative problem statements involving AI, Machine Learning, and technology
-* Continuously exploring opportunities to collaborate, learn, and build real-world solutions
-
----
-
-## 📚 Currently Learning
-
-* Data Structures & Algorithms
-* Advanced Java
-* Python
-* Web Development
-* Artificial Intelligence & Machine Learning
-* Database Management
-* Problem Solving and Competitive Programming
-
----
-
-## 🎯 Career Goals
-
-My goal is to continuously strengthen my technical foundation, build impactful projects, contribute to open-source and collaborative projects, and prepare myself for exciting opportunities in the software industry.
-
-I am particularly interested in exploring opportunities in:
-
-* Software Development
-* Full-Stack Development
-* Artificial Intelligence & Machine Learning
-* Data Structures & Algorithms
-* Technology Innovation
-
----
-
-## 📫 Connect With Me
-
-* 💼 LinkedIn: https://www.linkedin.com/in/bhavya-sri-8a514337b
-* 💻 GitHub: https://github.com/bhavya1101-cse
-* 📧 Email: bhavyasri.tech.01@gmail.com
-
----
-
-## ⭐ Portfolio
-
-If you find my projects interesting, feel free to explore my repositories and follow my journey as I continue to learn, build, and grow in technology.
-
-**Thanks for visiting my portfolio! 🚀**
+- Email: bhavyasri.tech.01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/bhavya-sri-8a514337b
+- GitHub: https://github.com/bhavya1101-cse
